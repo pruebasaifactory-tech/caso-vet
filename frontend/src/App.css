@@ -1,0 +1,44 @@
+.App {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.container {
+  max-width: 1200px;
+}
+
+.card {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  border: none;
+  margin-bottom: 20px;
+}
+
+.card-header {
+  background-color: #5b7a9a;
+  color: white;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background-color: #5b7a9a;
+  border-color: #3d5266;
+}
+
+.btn-primary:hover {
+  background-color: #3d5266;
+  border-color: #2c3e50;
+}
+
+.table th {
+  background-color: #e9ecef;
+  border-top: none;
+}
+
+.alert {
+  border-radius: 4px;
+}
+
+.form-control:focus {
+  border-color: #5b7a9a;
+  box-shadow: 0 0 0 0.2rem rgba(91, 122, 154, 0.25);
+}
