@@ -17,6 +17,11 @@ app.use(morgan('dev'));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
+// Importar rutas
+const farmRoutes = require('./routes/farmRoutes');
+const animalRoutes = require('./routes/animalRoutes');
+const visitRoutes = require('./routes/visitRoutes');
+
 // Rutas base
 app.get('/', (req, res) => {
   res.json({
@@ -34,6 +39,11 @@ app.get('/', (req, res) => {
 app.get('/health', (req, res) => {
   res.status(200).json({ status: 'OK', timestamp: new Date().toISOString() });
 });
+
+// Usar rutas de API
+app.use('/api/farms', farmRoutes);
+app.use('/api/animals', animalRoutes);
+app.use('/api/visits', visitRoutes);
 
 // Manejo de errores 404
 app.use((req, res, next) => {

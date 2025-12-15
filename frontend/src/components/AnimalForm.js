@@ -27,8 +27,9 @@ function AnimalForm({ animal = null, onSave, onCancel }) {
   
   const fetchFarms = async () => {
     try {
-      const response = await axios.get('http://localhost:5000/api/farms');
-      setFarms(response.data);
+      const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5001/api';
+      const response = await axios.get(`${API_URL}/farms`);
+      setFarms(response.data.data || response.data);
     } catch (error) {
       console.error('Error fetching farms:', error);
     }
@@ -87,9 +88,10 @@ function AnimalForm({ animal = null, onSave, onCancel }) {
     
     setLoading(true);
     try {
+      const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5001/api';
       const url = animal 
-        ? `http://localhost:5000/api/animals/${animal.id}`
-        : 'http://localhost:5000/api/animals';
+        ? `${API_URL}/animals/${animal.id}`
+        : `${API_URL}/animals`;
       
       const method = animal ? 'put' : 'post';
       
