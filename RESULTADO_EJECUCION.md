@@ -284,3 +284,4 @@ docker compose up -d frontend
 *Documento generado después de la ejecución y pruebas del sistema*  
 *Fecha: 15/12/2025 - 11:15 AM*
 
+

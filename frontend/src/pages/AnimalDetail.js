@@ -407,3 +407,4 @@ function AnimalDetail() {
 
 export default AnimalDetail;
 
+

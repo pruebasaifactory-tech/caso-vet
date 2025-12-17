@@ -117,3 +117,4 @@ router.delete('/:id', validateVisitId, visitController.deleteVisit);
 
 module.exports = router;
 
+

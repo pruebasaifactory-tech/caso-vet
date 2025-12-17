@@ -416,3 +416,4 @@ docker exec -it bovitrack-postgres psql -U postgres -d bovitrack -c "SELECT COUN
 *Generado automáticamente después de aplicar todas las correcciones*  
 *Fecha: 15/12/2025*
 
+
